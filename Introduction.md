@@ -42,9 +42,9 @@ _launch.json_
             "externalConsole": false,
             "MIMode": "lldb",
             "args": [
-                "--formula=\\\"((Fa & Fb & GFp0) | (FG!p0 & (G!a | G!b))) & G((p0 & !p1) | (!p0 & p1))\\\"",
-                "--input=\\\"a,b,c\\\"",
-                "--output=\\\"p0,p1\\\"",
+                "--formula=((Fa & Fb & GFp0) | (FG!p0 & (G!a | G!b))) & G((p0 & !p1) | (!p0 & p1))",
+                "--input=a,b,c",
+                "--output=p0,p1",
                 "--verbose",
                 "--algorithm=automaton"
             ],
