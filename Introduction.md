@@ -3,7 +3,7 @@ Requires C/C++ and CMake extensions in VS Code.
 
 I use the following configuration.
 
-tasks.json
+_tasks.json_
 ```json
 {
     "version": "2.0.0",
@@ -25,7 +25,7 @@ tasks.json
 ```
 
 
-launch.json
+_launch.json_
 ```json
 {
     "version": "0.2.0",
