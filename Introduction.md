@@ -52,3 +52,12 @@ _launch.json_
     ]
 }
 ```
+
+clang-format configuration
+```json
+{
+   BasedOnStyle: Google,
+   IndentWidth: 4,
+   ColumnLimit: 90
+}
+```
